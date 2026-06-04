@@ -1,0 +1,11 @@
+node_modules/
+temporary screenshots/
+.DS_Store
+CLAUDE.md
+email-draft.txt
+screenshot.mjs
+extract-frames.mjs
+serve.mjs
+package.json
+package-lock.json
+*.mov
